@@ -1,13 +1,13 @@
 # VocabMaster — chuyển sang Firebase
 
-Gói miễn phí **Spark** là đủ cho vài trăm SV (xem "Chi phí" cuối trang). Địa chỉ app không đổi: `l2practice.github.io/vocab-master`.
+Gói miễn phí **Spark** là đủ cho vài trăm SV (xem "Chi phí" cuối trang). Địa chỉ app không đổi: `lexical-master.vercel.app`.
 
 Cho tới khi bật công tắc (bước D), app vẫn chạy bằng Google Sheet như cũ.
 
 ## A. Firebase console (console.firebase.google.com)
 1. **Add project** (dùng đúng tài khoản Google đang sở hữu Apps Script của VocabMaster), ví dụ tên `vocabmaster-xxxx`. Tắt Google Analytics cũng được.
 2. **Authentication ▸ Sign-in method ▸ Email/Password ▸ Enable.**
-3. **Authentication ▸ Settings ▸ Authorized domains ▸ Add domain**: `l2practice.github.io`.
+3. **Authentication ▸ Settings ▸ Authorized domains ▸ Add domain**: `lexical-master.vercel.app`.
 4. **Firestore Database ▸ Create database ▸ Production mode**, vùng **asia-southeast1 (Singapore)**.
 5. **Firestore ▸ Rules**: dán toàn bộ file `firestore.rules`, rồi bấm **Publish**.
 6. **Project settings ▸ General ▸ Your apps ▸ Web (`</>`)**: đăng ký app, copy khối `firebaseConfig`.
